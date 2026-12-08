@@ -492,21 +492,21 @@
     const wrap = el("div", "data-table-wrap");
     const table = el("table", "sheet-grid");
     const trH = document.createElement("tr");
-    ["", "A (Siswa)", "B (Kuis 1)", "C (Kuis 2)", "D (Kuis 3)", "E =SUM(B2:D2)", "F =AVERAGE(B2:D2)", "G =IF(F2>=75;...)"].forEach(function (h) {
+    ["", "A (Siswa)", "B (Proyek 1)", "C (Proyek 2)", "D (Proyek 3)", "E =SUM(B2:D2)", "F =AVERAGE(B2:D2)", "G =IF(F2>=78;...)"].forEach(function (h) {
       trH.appendChild(el("th", "", h));
     });
 
     const trD = document.createElement("tr");
     trD.append(el("th", "", "2"), el("td", "", "Alya"));
 
-    const inputs = [85, 90, 80].map(function (val, idx) {
+    const inputs = [82, 88, 76].map(function (val, idx) {
       const td = document.createElement("td");
       const inp = el("input", "sheet-num-input");
       inp.type = "number";
       inp.min = "0";
       inp.max = "100";
       inp.value = String(val);
-      inp.setAttribute("aria-label", "Nilai Kuis " + (idx + 1));
+      inp.setAttribute("aria-label", "Nilai Proyek " + (idx + 1));
       td.appendChild(inp);
       trD.appendChild(td);
       return inp;
@@ -527,13 +527,13 @@
       const avg = +(sum / 3).toFixed(1);
       const max = Math.max.apply(null, vals);
       const min = Math.min.apply(null, vals);
-      const status = avg >= 75 ? "Tuntas" : "Belum Tuntas";
+      const status = avg >= 78 ? "Memenuhi" : "Bimbingan";
 
       tdSum.textContent = String(sum);
       tdAvg.textContent = String(avg);
       tdIf.textContent = status;
-      extraOut.className = "sim-output " + (avg >= 75 ? "is-ok" : "is-err");
-      extraOut.textContent = "=MAX(B2:D2) → " + max + "  |  =MIN(B2:D2) → " + min + "  |  =COUNT(B2:D2) → 3 sel angka  |  Status KKM 75: " + status;
+      extraOut.className = "sim-output " + (avg >= 78 ? "is-ok" : "is-err");
+      extraOut.textContent = "=MAX(B2:D2) → " + max + "  |  =MIN(B2:D2) → " + min + "  |  =COUNT(B2:D2) → 3 sel angka  |  Status batas 78: " + status;
     }
 
     inputs.forEach(function (i) { i.addEventListener("input", recalc); });
@@ -551,8 +551,8 @@
 
     const controls = el("div", "sim-row");
     const fns = [
-      { id: "add4", label: "f(x) = x + 4", calc: function (x) { return x + 4; }, expr: function (x) { return x + " + 4"; } },
-      { id: "2x1", label: "f(x) = 2x + 1", calc: function (x) { return 2 * x + 1; }, expr: function (x) { return "(2 × " + x + ") + 1"; } },
+      { id: "add6", label: "f(x) = x + 6", calc: function (x) { return x + 6; }, expr: function (x) { return x + " + 6"; } },
+      { id: "2x3", label: "f(x) = 2x + 3", calc: function (x) { return 2 * x + 3; }, expr: function (x) { return "(2 × " + x + ") + 3"; } },
       { id: "3x2", label: "f(x) = 3x - 2", calc: function (x) { return 3 * x - 2; }, expr: function (x) { return "(3 × " + x + ") - 2"; } }
     ];
     let activeFn = fns[2];
@@ -616,8 +616,8 @@
     const presets = el("div", "sim-row");
     presets.style.marginBottom = "12px";
     [
-      { label: "Contoh Desimal 5 (0101)", arr: [0, 1, 0, 1] },
-      { label: "Contoh Biner 1010 (10)", arr: [1, 0, 1, 0] },
+      { label: "Contoh Desimal 7 (0111)", arr: [0, 1, 1, 1] },
+      { label: "Contoh Biner 1011 (11)", arr: [1, 0, 1, 1] },
       { label: "Contoh Lampu 1101 (13)", arr: [1, 1, 0, 1] }
     ].forEach(function (p) {
       const b = el("button", "sim-btn", p.label);

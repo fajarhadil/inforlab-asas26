@@ -26,24 +26,24 @@ window.CLASS_VII_KBC = {
   ],
   kisiKisi: [
     [1, "PG", "Bab 1: Berpikir Komputasi", "Menjelaskan pengertian berpikir komputasional", "C1"],
-    [2, "PG", "Bab 1: Berpikir Komputasi", "Mengidentifikasi penerapan teknik dekomposisi dalam pembagian tugas kepanitiaan", "C2"],
-    [3, "PG", "Bab 1: Berpikir Komputasi", "Mengidentifikasi penerapan teknik abstraksi dalam pembuatan denah rute perjalanan", "C2"],
-    [4, "PG", "Bab 1: Berpikir Komputasi", "Menerapkan pengenalan pola untuk menentukan jumlah batang korek api pada pola ke-4 (bergambar)", "C3"],
+    [2, "PG", "Bab 1: Berpikir Komputasi", "Mengidentifikasi penerapan teknik dekomposisi dalam pembagian tugas sehari-hari", "C2"],
+    [3, "PG", "Bab 1: Berpikir Komputasi", "Mengidentifikasi penerapan teknik abstraksi dalam menyaring informasi penting", "C2"],
+    [4, "PG", "Bab 1: Berpikir Komputasi", "Menerapkan pengenalan pola untuk menentukan jumlah elemen pada pola gambar berikutnya", "C3"],
     [5, "PG", "Bab 1: Berpikir Komputasi", "Menjelaskan pengertian algoritma sebagai urutan langkah logis penyelesaian masalah", "C1"],
-    [6, "PG", "Bab 1: Berpikir Komputasi", "Menentukan rute terpendek menuju madrasah berdasarkan peta perjalanan (bergambar)", "C3"],
+    [6, "PG", "Bab 1: Berpikir Komputasi", "Menentukan rute terpendek berdasarkan peta perjalanan bergambar", "C3"],
     [7, "PG", "Bab 1: Berpikir Komputasi", "Memahami tujuan pemilihan jalur terpendek untuk menghasilkan solusi yang efisien dan optimal", "C2"],
     [8, "PG", "Bab 1: Berpikir Komputasi", "Menerapkan pengenalan pola untuk menentukan suku berikutnya pada deret bilangan kelipatan dua", "C3"],
     [9, "PG", "Bab 1: Berpikir Komputasi", "Menyebutkan empat fondasi (pilar) utama dalam berpikir komputasional", "C1"],
     [10, "PG", "Bab 1: Berpikir Komputasi", "Mengetahui pengertian variabel sebagai tempat penyimpanan nilai sementara dalam pemrograman", "C1"],
-    [11, "PG", "Bab 1: Berpikir Komputasi", "Menentukan urutan pelayanan berdasarkan ilustrasi antrean siswa di perpustakaan (bergambar)", "C2"],
+    [11, "PG", "Bab 1: Berpikir Komputasi", "Menentukan urutan pelayanan berdasarkan ilustrasi antrean teratur (bergambar)", "C2"],
     [12, "PG", "Bab 1: Berpikir Komputasi", "Menentukan urutan pelayanan bagi pengantre terakhir pada ilustrasi antrean", "C2"],
-    [13, "PG", "Bab 1: Berpikir Komputasi", "Mengurutkan langkah-langkah algoritma memasak mi instan secara logis dan sistematis", "C3"],
+    [13, "PG", "Bab 1: Berpikir Komputasi", "Mengurutkan langkah-langkah algoritma aktivitas sehari-hari secara logis dan sistematis", "C3"],
     [14, "PG", "Bab 1: Berpikir Komputasi", "Menelusuri hasil akhir dari urutan instruksi algoritma pengurangan sederhana", "C3"],
-    [15, "PG", "Bab 1: Berpikir Komputasi", "Memahami struktur logika percabangan (kondisi) pada aturan tata tertib madrasah", "C2"],
+    [15, "PG", "Bab 1: Berpikir Komputasi", "Memahami struktur logika percabangan (kondisi) pada aturan sehari-hari", "C2"],
     [16, "PG", "Bab 1: Berpikir Komputasi", "Memahami konsep struktur perulangan dalam aktivitas yang dilakukan berulang kali", "C2"],
     [17, "PG", "Bab 1: Berpikir Komputasi", "Menentukan total waktu minimal penyelesaian dua pekerjaan secara bersamaan", "C3"],
     [18, "PG", "Bab 1: Berpikir Komputasi", "Mengetahui pengertian pseudocode sebagai penulisan algoritma menyerupai bahasa sehari-hari", "C1"],
-    [19, "PG", "Bab 1: Berpikir Komputasi", "Menerapkan logika dua syarat dengan kata hubung DAN pada aturan peserta lomba", "C3"],
+    [19, "PG", "Bab 1: Berpikir Komputasi", "Menerapkan logika dua syarat dengan kata hubung DAN pada aturan suatu kegiatan", "C3"],
     [20, "PG", "Bab 1: Berpikir Komputasi", "Mengetahui proses pemeriksaan dan perbaikan kesalahan logika pada algoritma (debugging)", "C1"],
     [21, "PG", "Bab 2: Pengolahan Data", "Mengetahui pengertian data sebagai kumpulan fakta mentah yang belum diolah", "C1"],
     [22, "PG", "Bab 2: Pengolahan Data", "Mengidentifikasi contoh perangkat lunak perkakas pengolah lembar kerja (spreadsheet)", "C1"],
@@ -59,14 +59,14 @@ window.CLASS_VII_KBC = {
     [32, "PG", "Bab 2: Pengolahan Data", "Menerapkan fungsi logika =IF() untuk menentukan status kelulusan siswa pada tabel", "C3"],
     [33, "PG", "Bab 2: Pengolahan Data", "Mengetahui fungsi fitur Pengurutan (Sort) pada aplikasi pengolah lembar kerja", "C1"],
     [34, "PG", "Bab 2: Pengolahan Data", "Memahami fungsi fitur Penyaringan (Filter) untuk menampilkan data sesuai kriteria tertentu", "C2"],
-    [35, "PG", "Bab 2: Pengolahan Data", "Membaca dan membandingkan data pada grafik batang peminat ekstrakurikuler (bergambar)", "C2"],
+    [35, "PG", "Bab 2: Pengolahan Data", "Membaca dan membandingkan data pada grafik batang (bergambar)", "C2"],
     [36, "PG", "Bab 2: Pengolahan Data", "Menentukan jenis grafik lingkaran (Pie Chart) untuk menyajikan proporsi persentase keseluruhan", "C2"],
-    [37, "PG", "Bab 2: Pengolahan Data", "Menerapkan fungsi =COUNT() untuk menghitung banyaknya sel berisi angka pada tabel perpustakaan", "C3"],
+    [37, "PG", "Bab 2: Pengolahan Data", "Menerapkan fungsi =COUNT() untuk menghitung banyaknya sel berisi angka pada tabel", "C3"],
     [38, "PG", "Bab 2: Pengolahan Data", "Memahami akibat penulisan rumus pembagian dengan angka nol pada aplikasi lembar kerja", "C2"],
-    [39, "PG", "Bab 2: Pengolahan Data", "Menentukan format tipe data Teks (Text) agar angka nol (0) di depan nomor telepon tidak hilang", "C2"],
-    [40, "PG", "Bab 2: Pengolahan Data", "Mengetahui penulisan notasi rentang sel menggunakan tanda titik dua (A1:C5)", "C1"],
+    [39, "PG", "Bab 2: Pengolahan Data", "Menentukan format tipe data Teks (Text) agar angka nol (0) di depan tidak hilang", "C2"],
+    [40, "PG", "Bab 2: Pengolahan Data", "Mengetahui penulisan notasi rentang sel menggunakan tanda titik dua (:)", "C1"],
     ["U1", "Uraian", "Bab 1: Berpikir Komputasi", "Menyebutkan dan menjelaskan secara singkat 4 pilar utama dalam berpikir komputasional", "C2"],
-    ["U2", "Uraian", "Bab 1: Berpikir Komputasi", "Menyusun urutan algoritma sistematis untuk mengirimkan pesan singkat melalui aplikasi chat", "C3"],
+    ["U2", "Uraian", "Bab 1: Berpikir Komputasi", "Menyusun urutan algoritma sistematis untuk suatu aktivitas digital sehari-hari", "C3"],
     ["U3", "Uraian", "Bab 2: Pengolahan Data", "Menjelaskan perbedaan antara data dan informasi disertai masing-masing 1 contoh di madrasah", "C2"],
     ["U4", "Uraian", "Bab 2: Pengolahan Data", "Menuliskan rumus =SUM(), =AVERAGE(), dan =IF() berdasarkan tabel rekap nilai siswa", "C3"],
     ["U5", "Uraian", "Bab 2: Pengolahan Data", "Menjelaskan fungsi fitur Pengurutan (Sort) dan Penyaringan (Filter) pada pengolah lembar kerja", "C2"]
@@ -116,7 +116,7 @@ window.CLASS_VII_KBC = {
             title: "Rumus Cepat Pola Korek Api & Deret Kelipatan Dua",
             items: [
               "Segitiga berhimpit: Pola 1 = 3, Pola 2 = 5 (+2), Pola 3 = 7 (+2) → Pola 4 = 7 + 2 = 9 batang.",
-              "Jika di ujian keluar pola persegi berhimpit (1 persegi = 4 btg, 2 persegi berhimpit = 7 btg, 3 persegi = 10 btg): selisihnya selalu +3, sehingga Pola 4 = 10 + 3 = 13 batang!",
+              "Kuncinya: cukup hitung selisih pertambahan dari Pola 1 ke Pola 2 dan Pola 2 ke Pola 3, lalu tambahkan selisih tetap itu untuk menemukan Pola berikutnya tanpa perlu menggambar semuanya!",
               "Deret kelipatan dua: amati pengali tetap ×2 (contoh: 5, 10, 20, 40 → berikutnya 40 × 2 = 80)."
             ]
           }
@@ -146,7 +146,7 @@ window.CLASS_VII_KBC = {
       ],
       mindmap: [
         { title: "4 Pilar Utama", items: ["Dekomposisi: pecah masalah besar jadi kecil", "Pengenalan Pola: cari aturan berulang", "Abstraksi: saring detail tak relevan", "Algoritma: urutan langkah logis"] },
-        { title: "Pola & Deret", items: ["Korek api segitiga: +2 tiap pola (3, 5, 7, 9)", "Korek api persegi berhimpit: +3 tiap pola (4, 7, 10, 13)", "Deret kelipatan dua: kali 2 tiap suku"] },
+        { title: "Pola & Deret", items: ["Korek api segitiga: +2 tiap pola (3, 5, 7, 9)", "Cari selisih tetap antar-pola untuk bentuk apa pun", "Deret kelipatan dua: kali 2 tiap suku"] },
         { title: "Optimasi Solusi", items: ["Rute terpendek: jumlahkan tiap segmen", "Tujuan: solusi efisien & optimal", "Kerja paralel: ambil durasi terbesar"] },
         { title: "Antrean Teratur", items: ["Urutan ke-1 dilayani pertama", "Pengantre terakhir dilayani paling akhir"] }
       ],
@@ -186,24 +186,24 @@ window.CLASS_VII_KBC = {
         },
         {
           soalRef: "Analog PG 2", bloom: "C2",
-          question: "Ketua panitia lomba membagi tugas ke seksi acara, perlengkapan, konsumsi, dan dokumentasi. Teknik yang diterapkan adalah...",
+          question: "Tim redaksi majalah dinding membagi proyek besarnya menjadi bagian pencarian berita, pembuatan ilustrasi, pengetikan naskah, dan penataan tata letak. Teknik yang diterapkan adalah...",
           options: ["Abstraksi", "Dekomposisi", "Pengenalan pola", "Debugging"],
           answer: 1,
-          feedback: "Memecah tugas kepanitiaan yang besar menjadi bagian-bagian kecil disebut dekomposisi."
+          feedback: "Memecah proyek besar pembuatan majalah dinding menjadi tugas-tugas kecil yang mudah dikerjakan disebut dekomposisi."
         },
         {
           soalRef: "Analog PG 3", bloom: "C2",
-          question: "Saat membuat denah rute dari rumah ke madrasah, Sinta hanya menggambar jalan utama, jembatan, dan gedung madrasah tanpa menggambar warna pagar rumah warga. Teknik ini adalah...",
+          question: "Saat membuat kartu undangan rapat orang tua, panitia hanya menuliskan hari, tanggal, jam, tempat, dan agenda rapat, tanpa mencantumkan warna cat dinding atau merek kursi aula. Teknik ini adalah...",
           options: ["Algoritma", "Dekomposisi", "Abstraksi", "Pengenalan pola"],
           answer: 2,
-          feedback: "Abstraksi menyaring detail tidak penting (warna pagar) agar denah fokus pada informasi rute utama."
+          feedback: "Abstraksi menyaring detail tidak penting (warna cat, merek kursi) agar fokus pada informasi inti undangan."
         },
         {
           soalRef: "Analog PG 4", bloom: "C3",
-          question: "Susunan korek api membentuk deretan persegi berhimpit: Pola 1 = 4 batang, Pola 2 = 7 batang, Pola 3 = 10 batang. Banyak batang korek api pada Pola ke-4 adalah...",
-          options: ["12 batang", "13 batang", "14 batang", "16 batang"],
-          answer: 1,
-          feedback: "Selisih tiap pola selalu +3 (4 → 7 → 10), sehingga Pola ke-4 = 10 + 3 = 13 batang."
+          question: "Susunan lidi membentuk deretan segilima berhimpit: Pola 1 = 5 lidi, Pola 2 = 9 lidi, Pola 3 = 13 lidi. Banyak lidi pada Pola ke-4 adalah...",
+          options: ["15 lidi", "16 lidi", "17 lidi", "20 lidi"],
+          answer: 2,
+          feedback: "Selisih tiap pola selalu +4 (5 → 9 → 13), sehingga Pola ke-4 = 13 + 4 = 17 lidi."
         },
         {
           soalRef: "Analog PG 6 & 7", bloom: "C3",
@@ -219,14 +219,14 @@ window.CLASS_VII_KBC = {
         },
         {
           soalRef: "Analog PG 8", bloom: "C3",
-          question: "Diketahui deret bilangan kelipatan dua: 4, 8, 16, 32, ... Bilangan berikutnya pada deret tersebut adalah...",
-          options: ["48", "56", "64", "72"],
+          question: "Diketahui deret bilangan kelipatan dua: 5, 10, 20, 40, ... Bilangan berikutnya pada deret tersebut adalah...",
+          options: ["60", "70", "80", "90"],
           answer: 2,
-          feedback: "Aturan pola selalu dikali 2, sehingga suku berikutnya = 32 × 2 = 64."
+          feedback: "Aturan pola selalu dikali 2, sehingga suku berikutnya = 40 × 2 = 80."
         },
         {
           soalRef: "Analog PG 11 & 12", bloom: "C2",
-          question: "Pada antrean peminjaman buku di perpustakaan: [1. Raka, 2. Sinta, 3. Tari, 4. Umar]. Siapakah yang dilayani pertama dan siapa yang paling akhir?",
+          question: "Pada antrean loket koperasi madrasah: [1. Raka, 2. Sinta, 3. Tari, 4. Umar]. Siapakah yang dilayani pertama dan siapa yang paling akhir?",
           options: [
             "Pertama Umar, terakhir Raka",
             "Pertama Raka, terakhir Umar",
@@ -238,10 +238,10 @@ window.CLASS_VII_KBC = {
         },
         {
           soalRef: "Analog PG 17", bloom: "C3",
-          question: "Rafi menyalakan mesin cuci otomatis (20 menit) dan sekaligus membereskan kamar tidur (12 menit). Berapakah total waktu minimal agar kedua pekerjaan selesai?",
-          options: ["12 menit", "20 menit", "28 menit", "32 menit"],
-          answer: 1,
-          feedback: "Karena mesin cuci bekerja otomatis, Rafi dapat membereskan kamar sambil menunggu. Total waktu minimal cukup 20 menit."
+          question: "Nadia menanak nasi memakai rice cooker otomatis (25 menit) sekaligus menata piring di meja makan (8 menit). Berapakah total waktu minimal agar kedua pekerjaan selesai?",
+          options: ["8 menit", "17 menit", "25 menit", "33 menit"],
+          answer: 2,
+          feedback: "Karena rice cooker berjalan otomatis, Nadia bisa menata meja makan sambil menunggu nasi matang. Total waktu minimal cukup 25 menit."
         }
       ]
     },
@@ -291,14 +291,15 @@ window.CLASS_VII_KBC = {
             ]
           },
           bullets: [
-            "Percabangan / Kondisi (PG 15): 'JIKA siswa memakai atribut lengkap MAKA boleh ikut upacara, SELAIN ITU menghadap guru piket'.",
+            "Percabangan / Kondisi (PG 15): 'JIKA nilai ulangan minimal 75 MAKA siswa dinyatakan tuntas, SELAIN ITU siswa mengikuti perbaikan nilai'.",
             "Logika Dua Syarat DAN (PG 19): KEDUA syarat wajib terpenuhi sekaligus. Jika salah satu saja salah, maka hasilnya DITOLAK.",
             "Perulangan (PG 16): melakukan instruksi yang sama berulang kali sampai batas tertentu (misal membaca ikrar pelajar 3 kali berturut-turut)."
           ],
           callout: {
             title: "Tips Soal Urutan Algoritma (PG 13 & Uraian 2)",
             items: [
-              "Cek prasyarat logis: rebus air dulu sebelum memasukkan mi; pilih kontak dan ketik pesan dulu sebelum menekan tombol Kirim.",
+              "Cek prasyarat logis: wadah/aplikasi harus disiapkan atau dibuka dulu sebelum bahan dimasukkan atau pesan diketik.",
+              "Contoh algoritma membuat teh manis hangat: siapkan gelas & teh celup → tuang air panas → tambahkan gula → aduk hingga larut.",
               "Pada soal penelusuran variabel (PG 14), ikuti instruksi baris demi baris dari atas ke bawah."
             ]
           }
@@ -319,14 +320,14 @@ window.CLASS_VII_KBC = {
       ],
       essays: [
         {
-          badge: "Uraian No. 2 (C3)",
-          prompt: "Susunlah urutan algoritma sistematis untuk mengirimkan pesan singkat melalui aplikasi chat!",
+          badge: "Latihan Uraian 2 (Analog C3)",
+          prompt: "Tuliskan 5 langkah algoritma yang sistematis untuk mengirimkan file tugas melalui e-mail kepada guru, mulai dari membuka aplikasi hingga pesan terkirim!",
           answerPoints: [
-            "1. Nyalakan ponsel dan pastikan terhubung ke internet.",
-            "2. Buka aplikasi chat pada ponsel.",
-            "3. Pilih atau cari kontak penerima tujuan.",
-            "4. Ketikkan isi pesan dengan jelas dan sopan pada kolom teks.",
-            "5. Periksa kembali isi pesan, lalu tekan tombol Kirim (Send)."
+            "1. Pastikan perangkat terhubung ke internet dan buka aplikasi/situs e-mail.",
+            "2. Klik tombol Tulis (Compose) untuk membuat pesan baru.",
+            "3. Isi kolom 'To' dengan alamat e-mail guru dan kolom 'Subject' dengan judul tugas.",
+            "4. Tulis salam serta isi pesan singkat, lalu lampirkan (attach) file tugas.",
+            "5. Periksa kembali alamat serta lampiran, lalu tekan tombol Kirim (Send)."
           ]
         },
         {
@@ -351,15 +352,15 @@ window.CLASS_VII_KBC = {
         },
         {
           soalRef: "Analog PG 13", bloom: "C3",
-          question: "Urutan langkah memasak mi instan yang paling logis dan sistematis adalah: (1) Tuang bumbu ke mangkuk, (2) Didihkan air di panci, (3) Masukkan mi ke air mendidih hingga matang, (4) Tiriskan dan aduk mi bersama bumbu.",
+          question: "Perhatikan langkah membuat teh manis hangat berikut: (1) Aduk hingga gula larut, (2) Tuangkan air panas ke gelas, (3) Siapkan gelas bersih dan masukkan teh celup, (4) Tambahkan 2 sendok gula pasir. Urutan algoritma yang logis adalah...",
           options: [
             "(4) → (3) → (2) → (1)",
+            "(3) → (2) → (4) → (1)",
             "(2) → (3) → (1) → (4)",
-            "(3) → (4) → (1) → (2)",
             "(1) → (4) → (2) → (3)"
           ],
           answer: 1,
-          feedback: "Air dididihkan dulu (2), lalu mi direbus (3), bumbu disiapkan di mangkuk (1), baru ditiriskan dan diaduk (4)."
+          feedback: "Siapkan gelas & teh dulu (3), tuang air panas (2), tambahkan gula (4), lalu aduk hingga larut (1)."
         },
         {
           soalRef: "Analog PG 14", bloom: "C3",
@@ -370,17 +371,17 @@ window.CLASS_VII_KBC = {
         },
         {
           soalRef: "Analog PG 15", bloom: "C2",
-          question: "Aturan tata tertib berbunyi: 'JIKA datang sebelum pukul 07.00 MAKA langsung masuk kelas, SELAIN ITU melapor ke guru piket'. Struktur logika ini adalah...",
+          question: "Aturan promo koperasi sekolah berbunyi: 'JIKA total belanja minimal Rp50.000 MAKA mendapat bonus pena, SELAIN ITU membayar harga normal'. Struktur logika ini disebut...",
           options: ["Perulangan", "Percabangan (kondisi)", "Dekomposisi", "Pengurutan"],
           answer: 1,
-          feedback: "Struktur JIKA–MAKA–SELAIN ITU adalah percabangan (kondisi) untuk memilih tindakan berdasarkan syarat."
+          feedback: "Struktur JIKA–MAKA–SELAIN ITU adalah percabangan (kondisi) untuk menentukan tindakan sesuai syarat."
         },
         {
           soalRef: "Analog PG 16", bloom: "C2",
-          question: "Instruksi agar regu pramuka mengelilingi lapangan pemanasan sebanyak 5 putaran berturut-turut menerapkan konsep...",
+          question: "Instruksi petugas kebun untuk menyiram 8 pot bunga secara bergantian dengan cara yang sama sampai seluruh pot selesai disiram menerapkan konsep...",
           options: ["Percabangan", "Perulangan (looping)", "Debugging", "Abstraksi"],
           answer: 1,
-          feedback: "Melakukan kegiatan yang sama secara berulang kali sampai batas tertentu (5 putaran) adalah struktur perulangan."
+          feedback: "Melakukan kegiatan yang sama secara berulang kali sampai batas tertentu (8 pot selesai) adalah struktur perulangan."
         },
         {
           soalRef: "Analog PG 18", bloom: "C1",
@@ -391,15 +392,15 @@ window.CLASS_VII_KBC = {
         },
         {
           soalRef: "Analog PG 19", bloom: "C3",
-          question: "Syarat peserta lomba pidato adalah: 'Siswa MTsN 1 Trenggalek DAN membawa naskah tercetak'. Jika Hasan adalah siswa MTsN 1 Trenggalek tetapi lupa membawa naskah, maka...",
+          question: "Aturan perpustakaan berbunyi: 'Peminjam wajib membawa kartu anggota DAN tidak memiliki tanggungan denda'. Jika Rina membawa kartu anggota tetapi masih memiliki denda, maka...",
           options: [
-            "Hasan diterima karena syarat pertama benar",
-            "Hasan belum memenuhi syarat karena kata hubung DAN mewajibkan kedua syarat terpenuhi",
-            "Hasan langsung menjadi juara",
+            "Rina boleh meminjam karena kartu anggotanya lengkap",
+            "Rina belum boleh meminjam karena kata hubung DAN mewajibkan kedua syarat terpenuhi sekaligus",
+            "Denda otomatis dihapus tanpa syarat",
             "Syarat kedua diabaikan"
           ],
           answer: 1,
-          feedback: "Operator logika DAN menuntut KEDUA syarat bernilai benar sekaligus."
+          feedback: "Operator logika DAN menuntut KEDUA syarat bernilai benar sekaligus; jika satu gagal, permohonan ditolak."
         },
         {
           soalRef: "Analog PG 20", bloom: "C1",
@@ -532,7 +533,7 @@ window.CLASS_VII_KBC = {
         },
         {
           soalRef: "Analog PG 38 & 39", bloom: "C2",
-          question: "Agar angka nol (0) di depan nomor telepon 0812345 tidak hilang digunakan format ...; sedangkan mengetik rumus =50/0 akan menghasilkan ...",
+          question: "Agar angka nol (0) di depan kode induk 004512 tidak hilang digunakan format ...; sedangkan mengetik rumus =50/0 akan menghasilkan ...",
           options: [
             "Number; angka 50",
             "Text (Teks); pesan kesalahan karena pembagian dengan nol tidak diperbolehkan",
@@ -660,31 +661,31 @@ window.CLASS_VII_KBC = {
         },
         {
           soalRef: "Analog PG 28", bloom: "C3",
-          question: "Jika sel B2:B5 berisi nilai ulangan [70, 80, 90, 80], maka hasil dari rumus =AVERAGE(B2:B5) adalah...",
-          options: ["75", "80", "85", "320"],
+          question: "Jika sel B2:B5 berisi skor kuis [72, 84, 78, 90], maka hasil dari rumus =AVERAGE(B2:B5) adalah...",
+          options: ["78", "81", "84", "324"],
           answer: 1,
-          feedback: "(70 + 80 + 90 + 80) ÷ 4 = 320 ÷ 4 = 80."
+          feedback: "(72 + 84 + 78 + 90) ÷ 4 = 324 ÷ 4 = 81."
         },
         {
           soalRef: "Analog PG 29 & 30", bloom: "C3",
-          question: "Data suhu ruangan di B2:B5 adalah [24, 21, 27, 23]. Hasil =MAX(B2:B5) dan =MIN(B2:B5) berturut-turut adalah...",
-          options: ["21 dan 27", "27 dan 21", "24 dan 23", "95 dan 4"],
+          question: "Data tinggi lompatan (cm) di B2:B5 adalah [125, 118, 136, 129]. Hasil =MAX(B2:B5) dan =MIN(B2:B5) berturut-turut adalah...",
+          options: ["118 dan 136", "136 dan 118", "125 dan 129", "508 dan 4"],
           answer: 1,
-          feedback: "=MAX() menghasilkan nilai terbesar (27) dan =MIN() menghasilkan nilai terkecil (21)."
+          feedback: "=MAX() menghasilkan nilai terbesar (136) dan =MIN() menghasilkan nilai terkecil (118)."
         },
         {
           soalRef: "Analog PG 32", bloom: "C3",
-          question: "Rumus status kelulusan di sel G2 adalah =IF(F2>=75; \"Tuntas\"; \"Belum Tuntas\"). Jika nilai F2 = 74, maka hasil yang muncul adalah...",
-          options: ["Tuntas", "Belum Tuntas", "75", "Error"],
+          question: "Rumus seleksi tim di sel D2 adalah =IF(C2>=80; \"Lolos\"; \"Cadangan\"). Jika skor di sel C2 = 76, maka hasil yang muncul adalah...",
+          options: ["Lolos", "Cadangan", "80", "Error"],
           answer: 1,
-          feedback: "Karena 74 >= 75 bernilai SALAH, fungsi =IF() menampilkan bagian ketiga, yaitu 'Belum Tuntas'."
+          feedback: "Karena 76 >= 80 bernilai SALAH, fungsi =IF() menampilkan argumen ketiga, yaitu 'Cadangan'."
         },
         {
           soalRef: "Analog PG 33 & 34", bloom: "C2",
-          question: "Untuk mengurutkan nama siswa A–Z tanpa menyembunyikan baris dipakai fitur ...; sedangkan untuk menampilkan HANYA siswa kelas 7A dipakai fitur ...",
+          question: "Untuk mengurutkan daftar harga barang dari termurah ke termahal tanpa menyembunyikan baris dipakai fitur ...; sedangkan untuk menampilkan HANYA kategori 'Alat Tulis' dipakai fitur ...",
           options: ["Filter; Sort", "Sort; Filter", "AutoSum; Pie Chart", "Bold; Count"],
           answer: 1,
-          feedback: "Sort mengurutkan semua baris tanpa menyembunyikan data; Filter menyaring agar hanya baris sesuai kriteria yang tampil."
+          feedback: "Sort mengurutkan semua baris tanpa menyembunyikan data; Filter menyaring agar hanya baris sesuai kriteria ('Alat Tulis') yang tampil."
         },
         {
           soalRef: "Analog PG 35 & 36", bloom: "C2",
@@ -695,10 +696,10 @@ window.CLASS_VII_KBC = {
         },
         {
           soalRef: "Analog PG 37", bloom: "C3",
-          question: "Sel B2:B6 berisi data buku perpustakaan: [12, 'Dipinjam', 8, 'Rusak', 15]. Hasil dari rumus =COUNT(B2:B6) adalah...",
-          options: ["2", "3", "5", "35"],
+          question: "Sel B2:B6 berisi data stok kantin: [25, 40, 'Habis', 15, 30]. Hasil dari rumus =COUNT(B2:B6) adalah...",
+          options: ["3", "4", "5", "110"],
           answer: 1,
-          feedback: "=COUNT() hanya menghitung sel yang berisi angka (12, 8, 15), sehingga hasilnya 3."
+          feedback: "=COUNT() hanya menghitung sel berisi angka (25, 40, 15, 30), sementara teks 'Habis' diabaikan sehingga hasilnya 4."
         }
       ]
     }

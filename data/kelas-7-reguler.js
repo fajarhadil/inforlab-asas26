@@ -96,8 +96,8 @@ window.CLASS_VII_REGULER = {
             "Alasan utama kita mempelajari berpikir komputasional bukan agar kita berpikir kaku seperti mesin komputer atau selalu memakai komputer, melainkan untuk membantu kita memecahkan persoalan kompleks menjadi lebih mudah, cepat, dan efisien."
           ],
           bullets: [
-            "Contoh penerapan sehari-hari: merencanakan rute perjalanan terbaik dan tercepat sebelum berangkat menuju rumah teman atau lokasi acara.",
-            "Contoh lain: menyusun jadwal piket kelas, merencanakan anggaran kegiatan madrasah, atau mencari buku di perpustakaan secara sistematis."
+            "Contoh penerapan sehari-hari: menyusun jadwal persiapan lomba antarkelas atau menentukan urutan belanja paling ringkas di pasar agar hemat waktu.",
+            "Contoh lain: membagi jadwal piket kelas, merancang anggaran kegiatan ekstrakurikuler, atau mengelompokkan buku di perpustakaan secara sistematis."
           ]
         },
         {
@@ -112,7 +112,7 @@ window.CLASS_VII_REGULER = {
             rows: [
               ["1. Dekomposisi (Decomposition)", "PG 3, 5 • U2", "Memecah masalah besar dan kompleks menjadi bagian-bagian kecil agar mudah dikelola.", "Mekanik memperbaiki sepeda dengan mengecek rem, rantai, ban, dan setang satu per satu; membagi piket kelas jadi menyapu, menghapus papan, dan merapikan meja."],
               ["2. Pengenalan Pola (Pattern Recognition)", "PG 9, 10 • U2", "Menemukan persamaan, kemiripan, atau keteraturan pola yang berulang secara efisien.", "Mengamati kesamaan umum: semua sepeda motor punya 2 roda & setang; semua burung punya sayap & paruh; jadwal pelajaran berulang tiap Senin–Sabtu."],
-              ["3. Abstraksi (Abstraction)", "PG 6, 7 • U2", "Memisahkan dan menyaring detail spesifik yang tidak diperlukan agar fokus pada ciri utama.", "Menggambar kucing untuk poster: fokus pada bentuk kepala, telinga, kumis, dan ekor; abaikan detail tak penting seperti jumlah helai bulu atau kecepatan lari."],
+              ["3. Abstraksi (Abstraction)", "PG 6, 7 • U2", "Memisahkan dan menyaring detail spesifik yang tidak diperlukan agar fokus pada ciri utama.", "Membuat ikon rambu sepeda untuk papan parkir: fokus pada rangka, setang, dan dua roda; abaikan detail tak penting seperti harga sepeda, kecepatan kayuh, atau merek catnya."],
               ["4. Algoritma (Algorithm)", "PG 8 • U2", "Menyusun dan mengurutkan instruksi-instruksi logis secara sistematis dari awal sampai akhir.", "Urutan membuat jus buah: kupas buah → potong kecil → masukkan ke blender bersama air & gula → nyalakan blender → tuang ke gelas."]
             ]
           },
@@ -146,16 +146,16 @@ window.CLASS_VII_REGULER = {
       ],
       essays: [
         {
-          badge: "Uraian No. 1 (C2)",
-          prompt: "Jelaskan pengertian berpikir komputasional secara lengkap!",
+          badge: "Latihan Uraian 1 (Analog C2)",
+          prompt: "Menurut pemahamanmu, apa yang dimaksud dengan berpikir komputasional dan mengapa cara berpikir ini membantu dalam kegiatan belajar sehari-hari?",
           answerPoints: [
             "Berpikir komputasional (computational thinking) adalah penggunaan berbagai macam teknik dan pendekatan untuk membantu menyelesaikan suatu masalah secara sistematis, logis, dan terstruktur.",
-            "Tujuannya membantu manusia memecahkan masalah yang rumit menjadi lebih mudah, cepat, dan efisien dalam kehidupan sehari-hari."
+            "Manfaatnya membantu kita memecahkan masalah rumit menjadi lebih mudah, cepat, dan efisien dalam kehidupan sehari-hari."
           ]
         },
         {
-          badge: "Uraian No. 2 (C1)",
-          prompt: "Sebutkan 4 teknik kunci (cornerstones) dalam berpikir komputasional beserta penjelasan singkatnya!",
+          badge: "Latihan Uraian 2 (Analog C1)",
+          prompt: "Jika kamu diminta menjelaskan 4 fondasi utama (cornerstones) berpikir komputasional kepada adik kelas, apa saja keempat teknik tersebut beserta arti singkatnya?",
           answerPoints: [
             "1. Dekomposisi: memecah masalah besar menjadi bagian-bagian kecil yang lebih sederhana.",
             "2. Pengenalan Pola: menemukan persamaan, kemiripan, atau keteraturan berulang.",
@@ -193,15 +193,15 @@ window.CLASS_VII_REGULER = {
         },
         {
           soalRef: "Analog PG 4", bloom: "C3",
-          question: "Contoh penerapan berpikir komputasional dalam kehidupan sehari-hari seorang siswa adalah...",
+          question: "Manakah aktivitas sehari-hari berikut yang paling mencerminkan penerapan berpikir komputasional?",
           options: [
-            "Menghafal merek semua komputer di toko elektronik",
-            "Merencanakan urutan rute tercepat dan paling efisien sebelum berangkat ke rumah teman",
-            "Menunggu teman menyelesaikan semua pekerjaan kelompok",
-            "Bermain gim daring tanpa mengatur jadwal belajar"
+            "Membeli barang secara acak tanpa daftar kebutuhan",
+            "Menyusun urutan daftar belanja berdasarkan lorong toko agar cepat dan tidak terlewat",
+            "Menunda seluruh tugas kelompok sampai malam terakhir",
+            "Menghafal merek semua prosesor di katalog toko"
           ],
           answer: 1,
-          feedback: "Merencanakan urutan rute tercepat secara logis dan terstruktur adalah penerapan langsung berpikir komputasional sehari-hari."
+          feedback: "Menyusun langkah terstruktur berdasarkan urutan lorong toko agar cepat dan efisien adalah penerapan nyata berpikir komputasional."
         },
         {
           soalRef: "Analog PG 5", bloom: "C2",
@@ -212,10 +212,10 @@ window.CLASS_VII_REGULER = {
         },
         {
           soalRef: "Analog PG 6–7", bloom: "C3",
-          question: "Saat membuat ikon poster seekor kucing, desainer hanya menggambar bentuk kepala, telinga, kumis, dan ekor, lalu mengabaikan jumlah bulu dan kecepatan berlarinya. Teknik yang diterapkan adalah...",
+          question: "Saat menggambar ikon simbol rumah pada peta wisata, desainer hanya menggambar atap segitiga dan dinding kotak, lalu mengabaikan jumlah penghuni serta harga cat temboknya. Ciri yang diabaikan tersebut adalah penerapan teknik...",
           options: ["Algoritma", "Dekomposisi", "Pengenalan pola", "Abstraksi"],
           answer: 3,
-          feedback: "Abstraksi menyaring detail tidak penting (jumlah bulu, kecepatan lari) dan fokus pada karakteristik penting objek."
+          feedback: "Abstraksi menyaring detail tidak penting (jumlah penghuni, harga cat) agar fokus hanya pada bentuk ciri utama objek."
         },
         {
           soalRef: "Analog PG 8", bloom: "C2",
@@ -271,7 +271,7 @@ window.CLASS_VII_REGULER = {
             ]
           },
           bullets: [
-            "Ikon Google (PG No. 26): kenali simbol huruf 'G' empat warna (merah, kuning, hijau, biru) sebagai ikon layanan mesin pencari Google.",
+            "Mengenali Ikon Aplikasi (PG No. 26): bedakan ikon aplikasi penjelajah/pencari Google (seperti logo lingkaran 4 warna Google Chrome dan huruf 'G' Google) dengan ikon aplikasi chat atau media sosial seperti WhatsApp, Instagram, maupun TikTok.",
             "Keunggulan utama mesin pencari Google (PG No. 16): kecepatan tinggi dalam menampilkan hasil pencarian yang sangat relevan."
           ]
         },
@@ -342,22 +342,22 @@ window.CLASS_VII_REGULER = {
         },
         {
           soalRef: "Analog PG 23", bloom: "C2",
-          question: "Manakah di bawah ini yang merupakan SISTEM OPERASI dan BUKAN perangkat lunak peramban (browser)?",
-          options: ["Mozilla Firefox", "Google Chrome", "Microsoft Windows", "Microsoft Edge"],
+          question: "Manakah di bawah ini yang merupakan SISTEM OPERASI perangkat dan BUKAN aplikasi peramban (web browser)?",
+          options: ["Safari", "Opera", "Android", "Brave"],
           answer: 2,
-          feedback: "Microsoft Windows adalah sistem operasi pengatur komputer, sedangkan Firefox, Chrome, dan Edge adalah peramban (browser)."
+          feedback: "Android (serta Windows/Linux/macOS) adalah sistem operasi pengatur perangkat, sedangkan Safari, Opera, dan Brave adalah peramban (browser)."
         },
         {
           soalRef: "Analog PG 13 & 40", bloom: "C2",
-          question: "Manakah kelompok layanan yang seluruhnya merupakan mesin pencari (search engine)?",
+          question: "Seorang siswa ingin mencari artikel sejarah lewat layanan mesin pencari (search engine). Manakah kelompok layanan yang seluruhnya merupakan mesin pencari?",
           options: [
-            "Google, Bing, Yahoo Search",
-            "Google, Friendster, Microsoft Word",
-            "Chrome, Firefox, Windows",
-            "Gmail, Google Drive, Safari"
+            "DuckDuckGo, Bing, Yahoo Search",
+            "Google, Instagram, Microsoft Word",
+            "Safari, Opera, Linux",
+            "Gmail, Google Drive, Telegram"
           ],
           answer: 0,
-          feedback: "Google, Bing, dan Yahoo Search adalah layanan mesin pencari. Friendster adalah media sosial lama."
+          feedback: "DuckDuckGo, Bing, Yahoo Search, dan Google adalah layanan mesin pencari. Instagram dan Telegram adalah aplikasi media sosial/chat."
         },
         {
           soalRef: "Analog PG 16 & 24", bloom: "C2",
@@ -392,10 +392,10 @@ window.CLASS_VII_REGULER = {
         },
         {
           soalRef: "Analog PG 35", bloom: "C2",
-          question: "Teknologi cerdas yang mendukung kerja internal mesin pencari Google meliputi Web Crawler, NLP, dan Machine Learning. Manakah yang BUKAN teknologi internal mesin pencari?",
-          options: ["Web Crawler", "Natural Language Processing (NLP)", "Machine Learning", "Jaringan seluler 5G"],
-          answer: 3,
-          feedback: "5G adalah teknologi jaringan telekomunikasi seluler, bukan teknologi pemrosesan internal mesin pencari."
+          question: "Dalam cara kerja mesin pencari modern, robot perangkat lunak yang bertugas merayapi dan mengindeks halaman-halaman web di internet disebut...",
+          options: ["Bluetooth", "Web Crawler", "Jaringan seluler 4G/5G", "Flashdisk"],
+          answer: 1,
+          feedback: "Web Crawler adalah perayap web untuk mengindeks situs (bersama NLP dan Machine Learning). Jaringan seluler 4G/5G dan Bluetooth bukan teknologi internal mesin pencari."
         },
         {
           soalRef: "Analog PG 36", bloom: "C1",
@@ -487,8 +487,8 @@ window.CLASS_VII_REGULER = {
       ],
       essays: [
         {
-          badge: "Uraian No. 3 (C2)",
-          prompt: "Jelaskan keuntungan menggunakan surat elektronik (e-mail)!",
+          badge: "Latihan Uraian 3 (Analog C2)",
+          prompt: "Mengapa saat ini instansi sekolah lebih sering mengirim surat edaran digital lewat e-mail dibandingkan mengirim surat cetak satu per satu lewat pos?",
           answerPoints: [
             "1. Biaya pengiriman sangat murah bahkan gratis (hanya bermodal koneksi internet).",
             "2. Pengiriman berlangsung sangat cepat dalam hitungan detik ke mana saja.",
@@ -496,8 +496,8 @@ window.CLASS_VII_REGULER = {
           ]
         },
         {
-          badge: "Uraian No. 4 (C2)",
-          prompt: "Sebutkan etika-etika yang harus diperhatikan dalam ber-e-mail!",
+          badge: "Latihan Uraian 4 (Analog C2)",
+          prompt: "Rina ingin mengirim tugas praktik kepada wali kelas melalui e-mail. Tuliskan minimal 4 aturan sopan santun (etika ber-e-mail) yang harus ia terapkan!",
           answerPoints: [
             "Mengucapkan salam pembuka dan memperkenalkan diri (nama dan kelas).",
             "Menuliskan subjek (judul) yang jelas serta langsung ke pokok permasalahan.",
@@ -536,10 +536,15 @@ window.CLASS_VII_REGULER = {
         },
         {
           soalRef: "Analog PG 14", bloom: "C1",
-          question: "Batas ukuran maksimum file yang dapat langsung dilampirkan (attachment) dalam satu pesan Gmail adalah...",
-          options: ["5 MB", "15 GB", "25 MB", "100 MB"],
-          answer: 2,
-          feedback: "Batas maksimum lampiran langsung Gmail adalah 25 MB. Sedangkan 15 GB adalah kapasitas penyimpanan gratis Google Drive."
+          question: "Rafi hendak melampirkan video tugas berukuran 32 MB pada satu pesan Gmail. Mengapa Gmail tidak bisa melampirkannya secara langsung sebagai attachment biasa?",
+          options: [
+            "Karena Gmail hanya menerima file teks saja",
+            "Karena batas ukuran maksimum lampiran langsung Gmail adalah 25 MB (file > 25 MB dikirim lewat tautan Google Drive)",
+            "Karena batas maksimal Gmail hanya 2 MB",
+            "Karena video tidak dapat dikirim lewat internet"
+          ],
+          answer: 1,
+          feedback: "Batas maksimum lampiran langsung pada satu pesan Gmail adalah 25 MB. File di atas 25 MB otomatis dibagikan melalui Google Drive."
         },
         {
           soalRef: "Analog PG 19 & 20", bloom: "C1",

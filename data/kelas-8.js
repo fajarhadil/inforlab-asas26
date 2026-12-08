@@ -11,7 +11,7 @@ window.CLASS_VIII = {
   heroIntro: "Modul lengkap Kelas VIII: kuasai Bab 2 Berpikir Komputasional (fungsi, himpunan, desimal–biner–oktal, Stack & Queue) dan Bab 6 Analisis Data (VLOOKUP, HLOOKUP, INDEX, MATCH, CHOOSE, COUNTIFS, SUMIFS, PivotTable, & grafik).",
   formatText: "40 PG + 5 Uraian",
   sourceShort: "Buku Informatika VIII (Bab 2 & 6)",
-  searchPlaceholder: "Cari topik, misal irisan, biner 1010, LIFO, VLOOKUP, #N/A, atau SUMIFS...",
+  searchPlaceholder: "Cari topik, misal irisan, biner 1101, LIFO, VLOOKUP, #N/A, atau SUMIFS...",
   stats: [
     { strong: "4 Modul", text: "Bab 2 & Bab 6 lengkap" },
     { strong: "45 Indikator", text: "kisi-kisi (C1–C3)" },
@@ -26,22 +26,22 @@ window.CLASS_VIII = {
   ],
   kisiKisi: [
     [1, "PG", "Bab 2: Berpikir Komputasional", "Memahami aturan relasi masukan (input) dan keluaran (output) pada konsep fungsi", "C1"],
-    [2, "PG", "Bab 2: Berpikir Komputasional", "Menghitung nilai keluaran dari fungsi sederhana f(x) = x + 4", "C2"],
-    [3, "PG", "Bab 2: Berpikir Komputasional", "Menentukan keluaran dari diagram mesin fungsi f(x) = 2x + 1 (bergambar)", "C3"],
+    [2, "PG", "Bab 2: Berpikir Komputasional", "Menghitung nilai keluaran dari suatu fungsi matematika sederhana f(x)", "C2"],
+    [3, "PG", "Bab 2: Berpikir Komputasional", "Menentukan keluaran dari diagram mesin fungsi (bergambar)", "C3"],
     [4, "PG", "Bab 2: Berpikir Komputasional", "Mengetahui pengertian operasi irisan (intersection) pada himpunan", "C1"],
-    [5, "PG", "Bab 2: Berpikir Komputasional", "Menentukan anggota himpunan hasil irisan dari dua himpunan buah", "C2"],
-    [6, "PG", "Bab 2: Berpikir Komputasional", "Menentukan anggota himpunan hasil gabungan dari dua himpunan angka", "C2"],
+    [5, "PG", "Bab 2: Berpikir Komputasional", "Menentukan anggota himpunan hasil irisan dari dua himpunan", "C2"],
+    [6, "PG", "Bab 2: Berpikir Komputasional", "Menentukan anggota himpunan hasil gabungan dari dua himpunan", "C2"],
     [7, "PG", "Bab 2: Berpikir Komputasional", "Mengetahui pengertian sistem bilangan biner (basis 2)", "C1"],
     [8, "PG", "Bab 2: Berpikir Komputasional", "Mengetahui pengertian sistem bilangan desimal (basis 10)", "C1"],
-    [9, "PG", "Bab 2: Berpikir Komputasional", "Mengonversi bilangan desimal 5 menjadi bilangan biner", "C3"],
-    [10, "PG", "Bab 2: Berpikir Komputasional", "Mengonversi bilangan biner 1010 menjadi bilangan desimal", "C3"],
+    [9, "PG", "Bab 2: Berpikir Komputasional", "Mengonversi bilangan desimal menjadi bilangan biner", "C3"],
+    [10, "PG", "Bab 2: Berpikir Komputasional", "Mengonversi bilangan biner menjadi bilangan desimal", "C3"],
     [11, "PG", "Bab 2: Berpikir Komputasional", "Menentukan nilai desimal berdasarkan ilustrasi lampu indikator bit biner (bergambar)", "C3"],
     [12, "PG", "Bab 2: Berpikir Komputasional", "Mengetahui simbol angka penyusun sistem bilangan oktal (basis 8)", "C1"],
-    [13, "PG", "Bab 2: Berpikir Komputasional", "Mengonversi bilangan desimal 10 ke dalam sistem bilangan oktal", "C3"],
+    [13, "PG", "Bab 2: Berpikir Komputasional", "Mengonversi bilangan desimal ke dalam sistem bilangan oktal", "C3"],
     [14, "PG", "Bab 2: Berpikir Komputasional", "Mengetahui prinsip Last In, First Out (LIFO) pada struktur data Tumpukan (Stack)", "C1"],
-    [15, "PG", "Bab 2: Berpikir Komputasional", "Mengidentifikasi contoh penerapan prinsip Antrean (Queue) di madrasah", "C2"],
-    [16, "PG", "Bab 2: Berpikir Komputasional", "Menerapkan aturan pengambilan data pada ilustrasi tumpukan piring Stack (bergambar)", "C2"],
-    [17, "PG", "Bab 2: Berpikir Komputasional", "Menentukan bilangan berikutnya pada pola deret bilangan genap", "C2"],
+    [15, "PG", "Bab 2: Berpikir Komputasional", "Mengidentifikasi contoh penerapan prinsip Antrean (Queue) di lingkungan sekitar", "C2"],
+    [16, "PG", "Bab 2: Berpikir Komputasional", "Menerapkan aturan pengambilan data pada ilustrasi struktur data Stack (bergambar)", "C2"],
+    [17, "PG", "Bab 2: Berpikir Komputasional", "Menentukan bilangan berikutnya pada suatu pola deret bilangan", "C2"],
     [18, "PG", "Bab 2: Berpikir Komputasional", "Mengetahui pengertian algoritma sebagai urutan langkah logis penyelesaian masalah", "C1"],
     [19, "PG", "Bab 2: Berpikir Komputasional", "Menelusuri hasil keluaran dari urutan instruksi algoritma penjumlahan sederhana", "C2"],
     [20, "PG", "Bab 2: Berpikir Komputasional", "Mengetahui pengertian teknik dekomposisi dalam pemecahan masalah", "C1"],
@@ -50,16 +50,16 @@ window.CLASS_VIII = {
     [23, "PG", "Bab 6: Analisis Data", "Menerapkan rumus VLOOKUP untuk mengambil nama barang dari tabel referensi", "C3"],
     [24, "PG", "Bab 6: Analisis Data", "Memahami fungsi argumen col_index_num pada rumus VLOOKUP", "C2"],
     [25, "PG", "Bab 6: Analisis Data", "Memahami cara kerja fungsi =INDEX() untuk mengambil data berdasarkan urutan", "C2"],
-    [26, "PG", "Bab 6: Analisis Data", "Menerapkan fungsi =INDEX() untuk mengambil nama hari pada tabel", "C3"],
+    [26, "PG", "Bab 6: Analisis Data", "Menerapkan fungsi =INDEX() untuk mengambil data berdasarkan urutan pada tabel", "C3"],
     [27, "PG", "Bab 6: Analisis Data", "Mengetahui fungsi =MATCH() untuk mencari posisi nomor urut suatu data", "C1"],
     [28, "PG", "Bab 6: Analisis Data", "Memahami hasil keluaran dari fungsi =CHOOSE() berdasarkan nomor indeks", "C2"],
     [29, "PG", "Bab 6: Analisis Data", "Mengetahui fungsi =COUNTIFS() untuk menghitung banyaknya sel dengan kriteria tertentu", "C1"],
-    [30, "PG", "Bab 6: Analisis Data", "Menerapkan fungsi =COUNTIFS() untuk menghitung jumlah peserta Pramuka pada tabel", "C3"],
+    [30, "PG", "Bab 6: Analisis Data", "Menerapkan fungsi =COUNTIFS() untuk menghitung jumlah data sesuai kriteria pada tabel", "C3"],
     [31, "PG", "Bab 6: Analisis Data", "Mengetahui fungsi =SUMIFS() untuk menjumlahkan angka dengan kriteria tertentu", "C1"],
-    [32, "PG", "Bab 6: Analisis Data", "Menerapkan fungsi =SUMIFS() untuk menghitung total penjualan barang Buku pada tabel", "C3"],
+    [32, "PG", "Bab 6: Analisis Data", "Menerapkan fungsi =SUMIFS() untuk menghitung total nilai berdasarkan kriteria pada tabel", "C3"],
     [33, "PG", "Bab 6: Analisis Data", "Memahami fungsi argumen pertama (sum_range) pada sintaks rumus =SUMIFS()", "C2"],
     [34, "PG", "Bab 6: Analisis Data", "Mengetahui pengertian visualisasi data dalam bentuk grafik", "C1"],
-    [35, "PG", "Bab 6: Analisis Data", "Membaca data tertinggi pada grafik garis pengunjung perpustakaan (bergambar)", "C2"],
+    [35, "PG", "Bab 6: Analisis Data", "Membaca data tertinggi pada grafik garis (bergambar)", "C2"],
     [36, "PG", "Bab 6: Analisis Data", "Mengenali jenis grafik lingkaran (Pie Chart) untuk menyajikan persentase data", "C1"],
     [37, "PG", "Bab 6: Analisis Data", "Mengetahui fungsi fitur PivotTable untuk meringkas data tabel dalam jumlah banyak", "C1"],
     [38, "PG", "Bab 6: Analisis Data", "Memahami fungsi fitur Freeze Panes untuk mengunci baris judul tabel", "C2"],
@@ -129,15 +129,15 @@ window.CLASS_VIII = {
       ],
       flashcards: [
         { front: "Apa aturan utama relasi pada konsep Fungsi?", back: "Setiap SATU nilai masukan (input) dipasangkan dengan TEPAT SATU nilai keluaran (output)." },
-        { front: "Jika f(x) = 2x + 1 dan x = 6, berapa keluarannya?", back: "f(6) = (2 × 6) + 1 = 12 + 1 = 13." },
+        { front: "Jika f(x) = 3x + 2 dan x = 4, berapa keluarannya?", back: "f(4) = (3 × 4) + 2 = 12 + 2 = 14." },
         { front: "Apa pengertian operasi Irisan (Intersection) himpunan?", back: "Operasi yang mengambil anggota-anggota yang SAMA (dimiliki bersama) oleh dua buah himpunan." },
         { front: "Apa pengertian operasi Gabungan (Union) himpunan?", back: "Operasi yang menggabungkan SELURUH anggota dua himpunan menjadi satu daftar (anggota sama ditulis 1 kali)." },
         { front: "A = {3, 5, 7} dan B = {5, 7, 9}. Berapa Irisan dan Gabungannya?", back: "Irisan = {5, 7}; Gabungan = {3, 5, 7, 9}." }
       ],
       essays: [
         {
-          badge: "Uraian No. 1 (Latihan Analog — C2)",
-          prompt: "Diketahui Himpunan X (Ekskul Hadrah) = {Hasan, Irfan, Joni, Kamal} dan Himpunan Y (Ekskul Kaligrafi) = {Joni, Kamal, Lukman, Malik}. Tentukan: (a) Anggota irisan X dan Y! (b) Anggota gabungan X dan Y!",
+          badge: "Latihan Uraian 1 (Analog C2)",
+          prompt: "Diketahui Himpunan X (Ekskul Robotika) = {Hasan, Irfan, Joni, Kamal} dan Himpunan Y (Ekskul Futsal) = {Joni, Kamal, Lukman, Malik}. Tentukan: (a) Anggota irisan X dan Y! (b) Anggota gabungan X dan Y!",
           answerPoints: [
             "a) Irisan X dan Y = {Joni, Kamal} (anggota yang sama-sama ada di X dan Y).",
             "b) Gabungan X dan Y = {Hasan, Irfan, Joni, Kamal, Lukman, Malik} (seluruh anggota digabung tanpa duplikasi)."
@@ -159,17 +159,17 @@ window.CLASS_VIII = {
         },
         {
           soalRef: "Analog PG 2", bloom: "C2",
-          question: "Diketahui fungsi sederhana f(x) = x + 4. Jika nilai masukan x = 9, berapakah nilai keluarannya?",
-          options: ["5", "12", "13", "36"],
+          question: "Diketahui fungsi sederhana f(x) = x + 9. Jika nilai masukan x = 7, berapakah nilai keluarannya?",
+          options: ["14", "15", "16", "63"],
           answer: 2,
-          feedback: "f(9) = 9 + 4 = 13."
+          feedback: "Substitusikan x = 7 ke dalam rumus: f(7) = 7 + 9 = 16."
         },
         {
           soalRef: "Analog PG 3", bloom: "C3",
-          question: "Pada diagram mesin fungsi dengan aturan f(x) = 2x + 1, jika dimasukkan nilai x = 7, maka keluarannya adalah...",
-          options: ["14", "15", "16", "10"],
+          question: "Pada diagram mesin fungsi dengan aturan f(x) = 4x - 3, jika dimasukkan nilai x = 5, maka keluarannya adalah...",
+          options: ["12", "17", "20", "23"],
           answer: 1,
-          feedback: "f(7) = (2 × 7) + 1 = 14 + 1 = 15."
+          feedback: "f(5) = (4 × 5) - 3 = 20 - 3 = 17."
         },
         {
           soalRef: "Analog PG 4", bloom: "C1",
@@ -180,15 +180,15 @@ window.CLASS_VIII = {
         },
         {
           soalRef: "Analog PG 5", bloom: "C2",
-          question: "Diketahui A = {Mangga, Jeruk, Apel, Pisang} dan B = {Apel, Anggur, Jeruk}. Hasil irisan A dan B adalah...",
+          question: "Diketahui himpunan warna K = {Merah, Biru, Kuning, Hijau} dan L = {Hijau, Ungu, Biru}. Hasil irisan K dan L adalah...",
           options: [
-            "{Mangga, Pisang}",
-            "{Jeruk, Apel}",
-            "{Mangga, Jeruk, Apel, Pisang, Anggur}",
-            "{Anggur}"
+            "{Merah, Kuning}",
+            "{Biru, Hijau}",
+            "{Merah, Biru, Kuning, Hijau, Ungu}",
+            "{Ungu}"
           ],
           answer: 1,
-          feedback: "Anggota yang ada di A sekaligus di B adalah Jeruk dan Apel → {Jeruk, Apel}."
+          feedback: "Anggota yang ada di himpunan K sekaligus di L adalah Biru dan Hijau → {Biru, Hijau}."
         },
         {
           soalRef: "Analog PG 6", bloom: "C2",
@@ -236,9 +236,9 @@ window.CLASS_VIII = {
           table: {
             headers: ["Sistem Bilangan", "Soal Terkait", "Basis & Simbol", "Cara Konversi Cepat"],
             rows: [
-              ["Desimal", "PG 8, 9, 13 • U2a", "Basis 10 • Simbol: 0–9", "Ke Biner: pecah dengan bobot 8-4-2-1. Contoh: 5 = 4+1 → 101; 14 = 8+4+2 → 1110."],
-              ["Biner", "PG 7, 9–11 • U2", "Basis 2 • Simbol: 0 (Mati), 1 (Menyala)", "Ke Desimal: kalikan bit dengan 8, 4, 2, 1 lalu jumlahkan. Contoh: 1010 = (1×8)+(0×4)+(1×2)+(0×1) = 10."],
-              ["Oktal", "PG 12, 13", "Basis 8 • Simbol: 0, 1, 2, 3, 4, 5, 6, 7", "Desimal ke Oktal: bagi 8 lalu tulis hasil bagi + sisa. Contoh: 10 ÷ 8 = 1 sisa 2 → 12 (oktal)."]
+              ["Desimal", "PG 8, 9, 13 • U2a", "Basis 10 • Simbol: 0–9", "Ke Biner: pecah dengan bobot 8-4-2-1. Contoh: 7 = 4+2+1 → 111; 14 = 8+4+2 → 1110."],
+              ["Biner", "PG 7, 9–11 • U2", "Basis 2 • Simbol: 0 (Mati), 1 (Menyala)", "Ke Desimal: kalikan bit dengan 8, 4, 2, 1 lalu jumlahkan. Contoh: 1101 = (1×8)+(1×4)+(0×2)+(1×1) = 13."],
+              ["Oktal", "PG 12, 13", "Basis 8 • Simbol: 0, 1, 2, 3, 4, 5, 6, 7", "Desimal ke Oktal: bagi 8 lalu tulis hasil bagi + sisa. Contoh: 11 ÷ 8 = 1 sisa 3 → 13 (oktal)."]
             ]
           }
         },
@@ -266,8 +266,8 @@ window.CLASS_VIII = {
       ],
       flashcards: [
         { front: "Apa basis dan simbol angka sistem bilangan Biner, Oktal, dan Desimal?", back: "Biner: basis 2 (0, 1); Oktal: basis 8 (0–7); Desimal: basis 10 (0–9)." },
-        { front: "Berapa bentuk biner dari desimal 5 dan bentuk desimal dari biner 1010?", back: "Desimal 5 = 4 + 1 = 101 (biner). Biner 1010 = 8 + 2 = 10 (desimal)." },
-        { front: "Berapa bentuk oktal dari bilangan desimal 10?", back: "10 ÷ 8 = 1 sisa 2 → ditulis 12 (basis 8)." },
+        { front: "Berapa bentuk biner dari desimal 7 dan bentuk desimal dari biner 1101?", back: "Desimal 7 = 4 + 2 + 1 = 111 (biner). Biner 1101 = 8 + 4 + 1 = 13 (desimal)." },
+        { front: "Berapa bentuk oktal dari bilangan desimal 13?", back: "13 ÷ 8 = 1 sisa 5 → ditulis 15 (basis 8)." },
         { front: "Apa kepanjangan LIFO dan diterapkan pada struktur data apa?", back: "Last In, First Out (terakhir masuk, pertama keluar) — diterapkan pada Tumpukan (Stack)." },
         { front: "Apa kepanjangan FIFO dan diterapkan pada struktur data apa?", back: "First In, First Out (pertama masuk, pertama keluar) — diterapkan pada Antrean (Queue)." },
         { front: "Berikan contoh penerapan Stack dan Queue di madrasah!", back: "Stack: tumpukan piring di kantin atau tumpukan buku tugas di meja guru. Queue: antrean siswa di loket perpustakaan atau kasir kantin." },
@@ -329,10 +329,10 @@ window.CLASS_VIII = {
         },
         {
           soalRef: "Analog PG 14 & 16", bloom: "C2",
-          question: "Pada tumpukan piring (Stack — LIFO), piring dimasukkan berurutan: Putih (bawah), Biru (tengah), Hijau (atas). Jika ingin mengambil piring Putih, piring mana yang HARUS diambil pertama kali?",
-          options: ["Putih langsung", "Biru", "Hijau (paling atas / masuk terakhir)", "Semuanya bersamaan"],
+          question: "Pada tumpukan kotak bekal (Stack — LIFO), kotak ditumpuk berurutan: Kotak Merah (bawah), Kotak Abu-abu (tengah), Kotak Oranye (atas). Jika ingin mengambil Kotak Merah dengan aman, kotak mana yang HARUS diangkat pertama kali?",
+          options: ["Kotak Merah langsung dari bawah", "Kotak Abu-abu", "Kotak Oranye (paling atas / masuk terakhir)", "Semuanya bersamaan"],
           answer: 2,
-          feedback: "Prinsip LIFO (Last In, First Out) mewajibkan elemen paling atas yang masuk terakhir (Hijau) diambil pertama kali."
+          feedback: "Prinsip LIFO (Last In, First Out) mewajibkan elemen paling atas yang masuk terakhir (Kotak Oranye) diambil pertama kali."
         },
         {
           soalRef: "Analog PG 15", bloom: "C2",
@@ -348,10 +348,10 @@ window.CLASS_VIII = {
         },
         {
           soalRef: "Analog PG 17–20", bloom: "C2",
-          question: "Telusuri algoritma: (1) X = 12; (2) Y = 7; (3) Z = X + Y; (4) Tampilkan Z. Hasil keluaran algoritma tersebut adalah ...; dan bilangan berikutnya pada deret genap 6, 8, 10, 12, ... adalah ...",
-          options: ["19 dan 14", "5 dan 14", "19 dan 16", "17 dan 13"],
+          question: "Telusuri algoritma: (1) X = 12; (2) Y = 7; (3) Z = X + Y; (4) Tampilkan Z. Hasil keluaran algoritma tersebut adalah ...; dan bilangan berikutnya pada deret kelipatan tiga 3, 6, 9, 12, ... adalah ...",
+          options: ["19 dan 15", "5 dan 15", "19 dan 16", "17 dan 14"],
           answer: 0,
-          feedback: "Z = 12 + 7 = 19, dan deret genap selalu bertambah +2 sehingga setelah 12 adalah 14."
+          feedback: "Z = 12 + 7 = 19, dan deret kelipatan tiga selalu bertambah +3 sehingga setelah 12 adalah 15."
         }
       ]
     },
@@ -459,10 +459,10 @@ window.CLASS_VIII = {
         },
         {
           soalRef: "Analog PG 25 & 26", bloom: "C3",
-          question: "Rentang A2:A6 berisi nama hari [Senin, Selasa, Rabu, Kamis, Jumat]. Hasil dari rumus =INDEX(A2:A6; 4) adalah...",
-          options: ["Selasa", "Rabu", "Kamis", "Jumat"],
+          question: "Rentang A2:A6 berisi nama bulan [Januari, Februari, Maret, April, Mei]. Hasil dari rumus =INDEX(A2:A6; 4) adalah...",
+          options: ["Februari", "Maret", "April", "Mei"],
           answer: 2,
-          feedback: "=INDEX(A2:A6; 4) mengambil data urutan ke-4 dari daftar, yaitu 'Kamis'."
+          feedback: "=INDEX(A2:A6; 4) mengambil data urutan ke-4 dari daftar, yaitu 'April'."
         },
         {
           soalRef: "Analog PG 27", bloom: "C1",
@@ -473,10 +473,10 @@ window.CLASS_VIII = {
         },
         {
           soalRef: "Analog PG 28", bloom: "C2",
-          question: "Hasil keluaran dari rumus =CHOOSE(2; \"Juara 1\"; \"Juara 2\"; \"Juara 3\") adalah...",
-          options: ["Juara 1", "Juara 2", "Juara 3", "2"],
-          answer: 1,
-          feedback: "Nomor indeks 2 memilih nilai kedua dalam daftar, yaitu 'Juara 2'."
+          question: "Hasil keluaran dari rumus =CHOOSE(3; \"Pagi\"; \"Siang\"; \"Sore\"; \"Malam\") adalah...",
+          options: ["Pagi", "Siang", "Sore", "Malam"],
+          answer: 2,
+          feedback: "Nomor indeks 3 memilih nilai ketiga dalam daftar, yaitu 'Sore'."
         },
         {
           soalRef: "Analog PG 39", bloom: "C2",
@@ -558,7 +558,7 @@ window.CLASS_VIII = {
         }
       ],
       mindmap: [
-        { title: "COUNTIFS", items: ["Hitung BANYAKNYA sel sesuai kriteria", "Contoh: hitung jumlah peserta Pramuka"] },
+        { title: "COUNTIFS", items: ["Hitung BANYAKNYA sel sesuai kriteria", "Contoh: hitung peminat cabang olahraga atau pilihan warna"] },
         { title: "SUMIFS", items: ["Jumlahkan TOTAL ANGKA sesuai kriteria", "Argumen ke-1 WAJIB sum_range (rentang angka)!"] },
         { title: "Grafik (Visualisasi)", items: ["Line Chart: tren perubahan waktu", "Pie Chart: proporsi persentase (juring)"] },
         { title: "Kelola Tabel Besar", items: ["PivotTable: ringkas & kelompokkan data cepat", "Freeze Panes: kunci baris judul saat scroll"] }
@@ -592,15 +592,15 @@ window.CLASS_VIII = {
       practice: [
         {
           soalRef: "Analog PG 29 & 30", bloom: "C3",
-          question: "Kolom C2:C9 berisi nama ekstrakurikuler yang dipilih siswa. Rumus untuk menghitung berapa banyak siswa yang mengikuti 'Pramuka' adalah...",
+          question: "Kolom C2:C9 berisi cabang olahraga yang dipilih siswa. Rumus untuk menghitung berapa banyak siswa yang memilih 'Badminton' adalah...",
           options: [
-            "=SUMIFS(C2:C9; \"Pramuka\")",
-            "=COUNTIFS(C2:C9; \"Pramuka\")",
-            "=VLOOKUP(\"Pramuka\"; C2:C9; 1; FALSE)",
+            "=SUMIFS(C2:C9; \"Badminton\")",
+            "=COUNTIFS(C2:C9; \"Badminton\")",
+            "=VLOOKUP(\"Badminton\"; C2:C9; 1; FALSE)",
             "=INDEX(C2:C9; 1)"
           ],
           answer: 1,
-          feedback: "=COUNTIFS(criteria_range; criteria) menghitung banyaknya sel yang cocok dengan kriteria 'Pramuka'."
+          feedback: "=COUNTIFS(criteria_range; criteria) menghitung banyaknya sel yang cocok dengan kriteria 'Badminton'."
         },
         {
           soalRef: "Analog PG 31 & 33", bloom: "C2",
@@ -616,10 +616,10 @@ window.CLASS_VIII = {
         },
         {
           soalRef: "Analog PG 32", bloom: "C3",
-          question: "Kolom B2:B5 berisi ['Buku', 'Pensil', 'Buku', 'Pena'] dan kolom C2:C5 berisi jumlah terjual [14, 9, 16, 5]. Hasil =SUMIFS(C2:C5; B2:B5; \"Buku\") adalah...",
-          options: ["2", "23", "30", "44"],
+          question: "Kolom B2:B5 berisi ['Jus Jeruk', 'Teh Es', 'Jus Jeruk', 'Susu'] dan kolom C2:C5 berisi jumlah gelas terjual [12, 8, 18, 6]. Hasil =SUMIFS(C2:C5; B2:B5; \"Jus Jeruk\") adalah...",
+          options: ["2", "20", "30", "44"],
           answer: 2,
-          feedback: "SUMIFS menjumlahkan angka di C2:C5 untuk baris yang berkriteria 'Buku': 14 + 16 = 30."
+          feedback: "SUMIFS menjumlahkan angka di C2:C5 untuk baris yang berkriteria 'Jus Jeruk': 12 + 18 = 30."
         },
         {
           soalRef: "Analog PG 34", bloom: "C1",
