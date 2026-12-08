@@ -1,0 +1,239 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#3730a3">
+  <meta name="description" content="InforLab MTsN 1 Trenggalek — Ruang belajar interaktif, kisi-kisi lengkap 45 soal, flashcard, simulasi konsep, dan latihan ASAS Ganjil 2026/2027.">
+  <title>InforLab — MTsN 1 Trenggalek</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/theme.css">
+  <script src="data/kelas-7-reguler.js" defer></script>
+  <script src="data/kelas-7-kbc.js" defer></script>
+  <script src="data/kelas-8.js" defer></script>
+  <script src="assets/registry.js" defer></script>
+  <script src="assets/engine.js" defer></script>
+</head>
+<body data-class="vii-reguler">
+  <a class="skip-link" href="#main-content">Lewati langsung ke konten</a>
+
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" id="brand-link" href="#kelas/vii-reguler">
+        <span class="brand-logo" aria-hidden="true">
+          <svg viewBox="0 0 28 28" width="22" height="22" fill="none">
+            <rect x="3" y="3" width="9" height="9" rx="2.5" fill="currentColor" opacity="0.95"/>
+            <rect x="16" y="3" width="9" height="9" rx="4.5" fill="currentColor" opacity="0.45"/>
+            <rect x="3" y="16" width="9" height="9" rx="4.5" fill="currentColor" opacity="0.45"/>
+            <rect x="16" y="16" width="9" height="9" rx="2.5" fill="currentColor" opacity="0.95"/>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <strong>InforLab</strong>
+          <small id="brand-subtitle">MTsN 1 Trenggalek • ASAS Ganjil 2026/2027</small>
+        </span>
+      </a>
+
+      <nav class="topnav" aria-label="Navigasi utama">
+        <a id="nav-home" href="#kelas/vii-reguler">Ringkasan</a>
+        <a id="nav-syllabus" href="#kelas/vii-reguler/materi">Silabus</a>
+        <a id="nav-blueprint" href="#kelas/vii-reguler/kisi-kisi">Kisi-kisi 45 Soal</a>
+      </nav>
+
+      <div class="topbar-actions">
+        <span class="progress-badge" id="header-progress" title="Progres belajar kelas aktif">0% selesai</span>
+        <button type="button" class="share-btn" id="copy-link-btn" title="Salin tautan langsung kelas aktif">
+          <span aria-hidden="true">↗</span>
+          <span id="copy-link-label">Bagikan Kelas</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <section class="class-ribbon" aria-label="Pemilih jenjang kelas">
+    <div class="class-ribbon-inner">
+      <span class="ribbon-label">Pilih Kelas:</span>
+      <div class="class-pills" role="tablist" aria-label="Daftar kelas Informatika" id="class-switcher"></div>
+    </div>
+  </section>
+
+  <main id="main-content" class="shell">
+    <!-- HOME VIEW -->
+    <div id="home-view">
+      <section class="hero-studio" id="beranda">
+        <div class="hero-main">
+          <div class="hero-kicker">
+            <span class="kicker-dot" aria-hidden="true"></span>
+            <span id="hero-eyebrow">ASAS GANJIL 2026/2027 • KURIKULUM MERDEKA</span>
+          </div>
+          <h1 id="hero-title">Pahami Logika, Kuasai Data, <span class="accent-underline">Siap Tuntas ASAS</span></h1>
+          <p class="hero-desc" id="hero-intro">Ruang belajar mandiri Informatika MTsN 1 Trenggalek dengan materi terstruktur, simulasi interaktif, kartu hafalan, panduan uraian, dan bank latihan soal analog.</p>
+          <div class="hero-cta-row">
+            <a class="btn-solid" id="hero-cta-study" href="#kelas/vii-reguler/materi">Mulai Belajar Materi <span aria-hidden="true">→</span></a>
+            <a class="btn-outline" id="hero-cta-kisi" href="#kelas/vii-reguler/kisi-kisi">Lihat 45 Indikator Kisi-kisi</a>
+          </div>
+          <div class="hero-meta-strip" id="hero-stats" aria-label="Informasi cakupan ujian"></div>
+        </div>
+
+        <aside class="readiness-card" aria-label="Ringkasan kesiapan belajar">
+          <div class="readiness-head">
+            <div>
+              <span class="readiness-label">SIAP UJIAN</span>
+              <h2 id="readiness-class-name">Kelas VII Reguler</h2>
+            </div>
+            <span class="readiness-ring" id="readiness-percent">0%</span>
+          </div>
+          <div class="readiness-bar-track" aria-hidden="true">
+            <div class="readiness-bar-fill" id="readiness-bar" style="width: 0%"></div>
+          </div>
+          <dl class="readiness-metrics">
+            <div>
+              <dt>Topik Dipelajari</dt>
+              <dd id="metric-topics">0 / 4</dd>
+            </div>
+            <div>
+              <dt>Latihan Terjawab Benar</dt>
+              <dd id="metric-quiz">0 / 0</dd>
+            </div>
+            <div>
+              <dt>Format Asesmen</dt>
+              <dd id="metric-format">40 PG + 5 Uraian</dd>
+            </div>
+            <div>
+              <dt>Sumber Acuan</dt>
+              <dd id="metric-source">Modul ASAS 1</dd>
+            </div>
+          </dl>
+          <p class="readiness-tip" id="readiness-tip">Progres belajarmu tersimpan otomatis di browser perangkat ini tanpa perlu login.</p>
+        </aside>
+      </section>
+
+      <!-- SYLLABUS SECTION -->
+      <section class="section-block" id="silabus" aria-labelledby="syllabus-title">
+        <div class="section-head">
+          <div>
+            <span class="section-kicker">SILABUS &amp; MODUL BELAJAR</span>
+            <h2 id="syllabus-title">Materi Pokok &amp; Latihan Terarah</h2>
+          </div>
+          <label class="search-field" for="topic-search">
+            <span aria-hidden="true">⌕</span>
+            <input id="topic-search" type="search" placeholder="Cari topik, rumus, istilah, atau nomor soal..." autocomplete="off">
+          </label>
+        </div>
+
+        <div class="syllabus-grid" id="topic-grid" aria-live="polite"></div>
+        <p class="empty-box" id="empty-state" hidden>Tidak ada topik yang cocok dengan kata kunci tersebut. Coba istilah lain.</p>
+      </section>
+
+      <!-- FULL 45-ITEM BLUEPRINT SECTION -->
+      <section class="section-block blueprint-panel" id="kisi-kisi" aria-labelledby="blueprint-title">
+        <div class="section-head">
+          <div>
+            <span class="section-kicker">PEMETAAN LENGKAP ASAS</span>
+            <h2 id="blueprint-title">Tabel Kisi-kisi 45 Indikator Soal</h2>
+          </div>
+          <p class="section-sub" id="blueprint-note">Telusuri seluruh 40 Pilihan Ganda dan 5 Uraian. Saring berdasarkan bentuk soal atau level kognitif Bloom.</p>
+        </div>
+
+        <div class="bloom-summary" id="bloom-summary"></div>
+
+        <div class="filter-bar" role="group" aria-label="Filter kisi-kisi">
+          <div class="filter-chips" id="kisi-filter-chips"></div>
+          <label class="mini-search" for="kisi-search">
+            <input id="kisi-search" type="search" placeholder="Filter teks indikator..." autocomplete="off">
+          </label>
+        </div>
+
+        <div class="kisi-table-wrap">
+          <table class="kisi-table">
+            <thead>
+              <tr>
+                <th>No</th>
+                <th>Bentuk</th>
+                <th>Materi Pokok</th>
+                <th>Indikator Soal</th>
+                <th>Ranah</th>
+              </tr>
+            </thead>
+            <tbody id="kisi-table-body"></tbody>
+          </table>
+        </div>
+      </section>
+    </div>
+
+    <!-- TOPIC DETAIL VIEW -->
+    <div id="detail-view" hidden>
+      <div class="breadcrumb-bar">
+        <button type="button" class="back-pill" id="back-button">
+          <span aria-hidden="true">←</span> Kembali ke Silabus
+        </button>
+        <div class="breadcrumb-right">
+          <span class="class-tag" id="detail-class-pill">Kelas VII Reguler</span>
+          <button type="button" class="complete-btn" id="toggle-complete-btn" aria-pressed="false">
+            <span aria-hidden="true">○</span>
+            <span id="toggle-complete-label">Tandai Selesai</span>
+          </button>
+        </div>
+      </div>
+
+      <section class="topic-banner" id="detail-heading"></section>
+
+      <div class="workspace-layout">
+        <aside class="workspace-sidebar" aria-label="Navigasi topik dan ringkasan">
+          <div class="sidebar-card">
+            <p class="sidebar-title">Daftar Subbab</p>
+            <nav class="toc-list" id="toc-list" aria-label="Daftar subbab materi"></nav>
+          </div>
+          <div class="sidebar-card">
+            <p class="sidebar-title">Capaian Topik Ini</p>
+            <div class="sidebar-score" id="sidebar-quiz-stat">Kuis: 0 / 0 benar</div>
+            <div class="sidebar-nav-topics" id="sidebar-topic-nav"></div>
+          </div>
+        </aside>
+
+        <div class="workspace-main">
+          <div class="mode-tabs" role="tablist" aria-label="Mode belajar materi">
+            <button type="button" class="mode-tab is-active" data-view="reading" role="tab" aria-selected="true">📖 Materi &amp; Simulasi</button>
+            <button type="button" class="mode-tab" data-view="mindmap" role="tab" aria-selected="false">🗺️ Peta Konsep</button>
+            <button type="button" class="mode-tab" data-view="flashcards" role="tab" aria-selected="false">🃏 Flashcard</button>
+            <button type="button" class="mode-tab" data-view="essays" role="tab" aria-selected="false" id="essays-tab-btn">✍️ Panduan Uraian</button>
+          </div>
+
+          <section class="study-surface" id="reading-view"></section>
+          <section class="study-surface" id="mindmap-view" hidden></section>
+          <section class="study-surface" id="flashcards-view" hidden></section>
+          <section class="study-surface" id="essays-view" hidden></section>
+
+          <section class="quiz-zone" id="latihan-zone" aria-labelledby="practice-title">
+            <div class="quiz-zone-head">
+              <div>
+                <span class="section-kicker">UJI PEMAHAMAN ANALOG</span>
+                <h2 id="practice-title">Latihan Soal Pilihan Ganda</h2>
+              </div>
+              <div class="quiz-controls">
+                <span class="quiz-score-chip" id="practice-score" aria-live="polite">Skor: 0 / 0</span>
+                <button type="button" class="reset-quiz-btn" id="reset-quiz-btn">Ulangi Kuis</button>
+              </div>
+            </div>
+            <p class="quiz-intro">Soal analog disusun sesuai indikator kisi-kisi (berbeda dari naskah ujian asli). Pilih opsi A, B, C, atau D lalu periksa pembahasan lengkapnya.</p>
+            <div class="quiz-stack" id="practice-list"></div>
+          </section>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <strong>InforLab</strong>
+        <span>MTsN 1 Trenggalek • ASAS Ganjil 2026/2027</span>
+      </div>
+      <p>Pahami Logika, Kuasai Data, Siap Tuntas ASAS — Modul belajar mandiri tanpa login.</p>
+      <a id="footer-top-link" href="#kelas/vii-reguler">Ke atas ↑</a>
+    </div>
+  </footer>
+</body>
+</html>
